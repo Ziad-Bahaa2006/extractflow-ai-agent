@@ -1,0 +1,141 @@
+/* ExtractFlow - Minimal Slate / Indigo B2B SaaS Styling */
+
+:root {
+    --ef-bg: #F8FAFC;
+    --ef-surface: #FFFFFF;
+    --ef-border: #E2E8F0;
+    --ef-text: #0F172A;
+    --ef-muted: #475569;
+    --ef-indigo: #4F46E5;
+    --ef-indigo-soft: #EEF2FF;
+    --ef-green: #166534;
+    --ef-green-soft: #DCFCE7;
+    --ef-amber: #92400E;
+    --ef-amber-soft: #FEF3C7;
+    --ef-red: #991B1B;
+    --ef-red-soft: #FEE2E2;
+}
+
+.block-container {
+    padding-top: 1.25rem;
+    padding-bottom: 2rem;
+    max-width: 1320px;
+}
+
+hr {
+    margin: 0.85rem 0;
+}
+
+/* Header & Brand */
+.ef-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--ef-border);
+}
+
+.ef-title {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--ef-text);
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.ef-subtitle {
+    font-size: 0.9rem;
+    color: var(--ef-muted);
+    margin: 0.15rem 0 0 0;
+}
+
+/* Status Badges */
+.ef-badge {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    border: 1px solid transparent;
+}
+
+.ef-badge-live {
+    background-color: var(--ef-indigo-soft);
+    color: var(--ef-indigo);
+    border-color: #C7D2FE;
+}
+
+.ef-badge-demo {
+    background-color: #F1F5F9;
+    color: #334155;
+    border-color: #CBD5E1;
+}
+
+.ef-pill-verified {
+    background-color: var(--ef-green-soft);
+    color: var(--ef-green);
+}
+
+.ef-pill-review {
+    background-color: var(--ef-amber-soft);
+    color: var(--ef-amber);
+}
+
+.ef-pill-mismatch {
+    background-color: var(--ef-red-soft);
+    color: var(--ef-red);
+}
+
+/* Metric Cards */
+div[data-testid="stMetric"] {
+    background-color: var(--ef-surface);
+    border: 1px solid var(--ef-border);
+    border-radius: 10px;
+    padding: 0.7rem 0.9rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+div[data-testid="stMetricLabel"] p {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--ef-muted);
+}
+
+div[data-testid="stMetricValue"] {
+    font-size: 1.48rem !important;
+    line-height: 1.25 !important;
+}
+
+/* RTL & Arabic Support for Text Areas and Tables */
+textarea,
+input[type="text"] {
+    unicode-bidi: plaintext;
+}
+
+.ef-rtl-note {
+    unicode-bidi: plaintext;
+    text-align: start;
+}
+
+/* Audit Card */
+.ef-audit-box {
+    background-color: var(--ef-surface);
+    border: 1px solid var(--ef-border);
+    border-radius: 10px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 0.75rem;
+}
+
+.ef-audit-title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--ef-text);
+    margin-bottom: 0.4rem;
+}
+
+/* Sidebar spacing */
+section[data-testid="stSidebar"] .block-container {
+    padding-top: 1.25rem;
+}
